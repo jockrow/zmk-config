@@ -57,11 +57,6 @@
     combos {
         compatible = "zmk,combos";
 
-        layer3 {
-            bindings = <&mo 3>;
-            key-positions = <56 61>;
-        };
-
         softoff {
             bindings = <&soft_off>;
             key-positions = <14 28 40>;
