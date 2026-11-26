@@ -57,15 +57,18 @@
     combos {
         compatible = "zmk,combos";
 
-        tri_layer {
-            if-layers = <1 2>;
-            then-layer = <3>;
-        };
-
-
         softoff {
             bindings = <&soft_off>;
             key-positions = <14 28 40>;
+        };
+    };
+
+    conditional_layers {
+        compatible = "zmk,conditional-layers";
+
+        tri_layer {
+            if-layers = <1 2>;
+            then-layer = <3>;
         };
     };
 
